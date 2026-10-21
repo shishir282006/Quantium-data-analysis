@@ -52,7 +52,7 @@ The dataset includes:
 ## 🧑‍💻 Author
 - **Tushar**  
 - Data Science Intern | B.Tech Computer Science (3rd Year)  
-- Skills: Data Cleaning, Visualization, Statistical Testing  
+- Skills: Data Cleaning and merging, Visualization, Statistical Testing  
 
 ## 📜 License
 This project is for **educational purposes only** under the Quantium Virtual Internship program.
